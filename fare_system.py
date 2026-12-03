@@ -12,11 +12,11 @@ class Vehicle(ABC):
         def set_plate_number(self, plate_number):
             self.__plate_number = plate_number
     def get_capacity(self):
-        return self.__capacity
+        return self._capacity
 
     def set_capacity(self, capacity):
         if isinstance(capacity, int) and not isinstance(capacity, bool) and capacity > 0:
-            self.__capacity = capacity
+            self._capacity = capacity
         else:
             print("Invalid capacity.")
 # set_capacity only accepts a whole number greater than 0.
